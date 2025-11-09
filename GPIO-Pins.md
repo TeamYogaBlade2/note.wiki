@@ -1,4 +1,15 @@
 ```
+1 [MODE 0 - GPIO]
+2 [PULL_SEL (Pullup)]
+3 [DIN]
+4 [DOUT (output voltage) / 1 - high voltage (1.8V/2.8V..) ,0 - low voltage]
+5 [PULL EN (Pull-up enabled)]
+6 [DIR (Input on the next direction)(3,4 decision is valid]
+7 [INV]
+8 [IES]
+```
+
+```
 ~ # cat /sys/devices/virtual/misc/mtgpio/pin
 PIN: [MODE] [PULL_SEL] [DIN] [DOUT] [PULL EN] [DIR] [INV] [IES]
   0:11101001
