@@ -1,5 +1,5 @@
 ```
--# find /sys/devices/platform/mt*i2c.* -mindepth 2 -name 'driver' -print -exec realpath '{}' \; -exec echo \;
+~ # find /sys/devices/platform/mt*i2c.* -mindepth 2 -name 'driver' -print -exec realpath '{}' \; -exec echo \;
 /sys/devices/platform/mt-i2c.0/i2c-0/0-0038/driver
 /sys/bus/i2c/drivers/mtk-tpd
 
