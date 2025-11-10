@@ -298,6 +298,28 @@ PIN: [MODE] [PULL_SEL] [DIN] [DOUT] [PULL EN] [DIR] [INV] [IES]
 
 ## Known GPIO Pins
 
+### GPIO73 (`GPIO_SPEAKER_EN_PIN`)
+
+[ref:GPIO142](#GPIO142)
+
+### GPIO142 (`GPIO_RECEIVER_EN_PIN`)
+
+```c
+int32_t pc;
+int32_t var_4 = pc;
+void arg_0;
+void* var_c = &arg_0;
+mt_set_gpio_mode(0x49, 0);
+mt_set_gpio_pull_enable(0x49, 1);
+mt_set_gpio_mode(0x8e, 0);
+mt_set_gpio_pull_enable(0x8e, 1);
+*data_c0b970b8 = (0 << 32) | 0;
+return 1;
+```
+
+https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-new/blob/9cbc08db2835715f49ef0a1c032b218fbb707bd5/mediatek/custom/common/kernel/sound/amp_sn2145b/yusu_android_speaker.c#L62-L72
+
+
 ### 255: GPIOEXT23 (`GPIO_CHR_CE_PIN`)
 
 https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-new/blob/85e938d6bcf6150cc6ad36df1b697b22f9a4a1c3/mediatek/platform/mt6589/kernel/drivers/power/mt_battery_bq24196.c#L3721-L3765
