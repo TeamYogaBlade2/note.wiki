@@ -1,0 +1,59 @@
+## GPIO73 (`GPIO_SPEAKER_EN_PIN`)
+
+[ref:GPIO142](#gpio142-gpio_receiver_en_pin)
+
+## GPIO142 (`GPIO_RECEIVER_EN_PIN`)
+
+```c
+int32_t pc;
+int32_t var_4 = pc;
+void arg_0;
+void* var_c = &arg_0;
+mt_set_gpio_mode(0x49, 0);
+mt_set_gpio_pull_enable(0x49, 1);
+mt_set_gpio_mode(0x8e, 0);
+mt_set_gpio_pull_enable(0x8e, 1);
+*data_c0b970b8 = (0 << 32) | 0;
+return 1;
+```
+
+https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-new/blob/9cbc08db2835715f49ef0a1c032b218fbb707bd5/mediatek/custom/common/kernel/sound/amp_sn2145b/yusu_android_speaker.c#L62-L72
+
+
+## 255: GPIOEXT23 (`GPIO_CHR_CE_PIN`)
+
+https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-new/blob/85e938d6bcf6150cc6ad36df1b697b22f9a4a1c3/mediatek/platform/mt6589/kernel/drivers/power/mt_battery_bq24196.c#L3721-L3765
+
+```c
+bq24196_set_chg_config(0)
+msleep(0x64)
+r5_1 = get_i_sense_volt(0xa)
+int32_t var_3c_1 = get_bat_sense_volt(0xa)
+bq24196_set_chg_config(1)
+msleep(0x64)
+mt_set_gpio_mode(0xff, 0)
+mt_set_gpio_dir(0xff, 1)
+mt_set_gpio_out(0xff, 0)
+bq24196_set_en_hiz(0)
+bq24196_set_vindpm(0xa)
+bq24196_set_reg_rst(0)
+bq24196_set_wdt_rst(1)
+bq24196_set_sys_min(7)
+bq24196_set_iprechg(3)
+bq24196_set_iterm(1)
+bq24196_set_vreg(0x35)
+bq24196_set_batlowv(1)
+bq24196_set_vrechg(0)
+bq24196_set_en_term(1)
+bq24196_set_term_stat(0)
+bq24196_set_watchdog(1)
+bq24196_set_en_timer(0)
+bq24196_set_int_mask(0)
+select_charging_curret_bq24196()
+int32_t r0_7 = BattVoltToTemp(get_tbat_volt(5))
+var_34_1 = r0_7
+if (data_c0ba2d1c == 0 && r0_7 + 0x13 u<= 0x4e)
+```
+<img width="699" height="788" alt="image" src="https://github.com/user-attachments/assets/2fc083f5-ff78-4f43-af53-0f3ef3f59e8a" />
+
+https://gemini.google.com/share/49608e07fc28
