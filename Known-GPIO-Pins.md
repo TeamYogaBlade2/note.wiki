@@ -2,6 +2,19 @@
 
 [ref:GPIO142](#gpio142-gpio_receiver_en_pin)
 
+## GPIO115 (`GPIO_ACCDET_EINT_PIN`)
+
+```c
+printk("<4>[Accdet]accdet_setup_eint\n", r1_40);
+mt_set_gpio_mode(0x73, 1);
+mt_set_gpio_dir(0x73, 0);
+mt_set_gpio_pull_enable(0x73, 0);
+mt_eint_set_sens(0xa, 1);
+mt_eint_set_hw_debounce(0xa, 0x100); 
+```
+
+https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-new/blob/9cbc08db2835715f49ef0a1c032b218fbb707bd5/mediatek/platform/mt6589/kernel/drivers/accdet/accdet.c#L482
+
 ## GPIO142 (`GPIO_RECEIVER_EN_PIN`)
 
 ```c
