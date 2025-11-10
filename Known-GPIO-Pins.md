@@ -32,6 +32,24 @@ return 1;
 
 https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-new/blob/9cbc08db2835715f49ef0a1c032b218fbb707bd5/mediatek/custom/common/kernel/sound/amp_sn2145b/yusu_android_speaker.c#L62-L72
 
+### GPIO177 (`SPKR_GPIO_EN_PIN`)
+
+```c
+int32_t accdet_turn_off_speaker() {
+int32_t pc;
+int32_t var_4 = pc;
+void arg_0;
+void* var_c = &arg_0;
+mt_set_gpio_dir(0xb1, 1);
+mt_set_gpio_out(0xb1, 0);
+mt_set_gpio_dir(0xb2, 1);
+return mt_set_gpio_dir(0xb2, 0);
+}
+```
+
+https://github.com/lenovo-a3-dev/android_kernel_lenovo_mt8389/blob/63c648e6262ed09fcc0694123f6a27e262830850/mediatek/platform/mt6589/kernel/drivers/accdet/accdet.c#L398-L406
+
+### GPIO118 (`SPKL_GPIO_EN_PIN`)
 
 ## 255: GPIOEXT23 (`GPIO_CHR_CE_PIN`)
 
