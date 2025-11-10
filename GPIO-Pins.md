@@ -295,3 +295,11 @@ PIN: [MODE] [PULL_SEL] [DIN] [DOUT] [PULL EN] [DIR] [INV] [IES]
 280:10100101
 ~ #
 ```
+
+## Known GPIO Pins
+
+### 255 (`GPIO_CHR_CE_PIN`)
+
+<img width="699" height="788" alt="image" src="https://github.com/user-attachments/assets/2fc083f5-ff78-4f43-af53-0f3ef3f59e8a" />
+
+https://gemini.google.com/share/49608e07fc28
