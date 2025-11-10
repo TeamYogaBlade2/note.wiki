@@ -300,7 +300,7 @@ PIN: [MODE] [PULL_SEL] [DIN] [DOUT] [PULL EN] [DIR] [INV] [IES]
 
 ### GPIO73 (`GPIO_SPEAKER_EN_PIN`)
 
-[ref:GPIO142](#GPIO142 (`GPIO_RECEIVER_EN_PIN`))
+[ref:GPIO142](#gpio142-gpio_receiver_en_pin)
 
 ### GPIO142 (`GPIO_RECEIVER_EN_PIN`)
 
