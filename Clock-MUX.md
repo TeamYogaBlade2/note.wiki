@@ -15,6 +15,7 @@
 | apll1_ref_parents | mt2712 | clkaud_ext_i_2 | clkaud_ext_i_1 | clki2si0_mck_i | clki2si1_mck_i | clki2si2_mck_i | clktdmin_mclk_i | clki2si2_mck_i | clktdmin_mclk_i |  |  |  |  |  |  |  |  |
 | apll_parents | mt2701 | clk26m | audpll | audpll_d4 | audpll_d8 | audpll_d16 | audpll_d24 | clk26m | clk26m |  |  |  |  |  |  |  |  |
 | apll_parents | mt2712 | clk26m | apll1_ck | apll1_d2 | apll1_d4 | apll1_d8 | apll1_d16 | apll2_ck | apll2_d2 | apll2_d4 | apll2_d8 | apll2_d16 | clk26m | clk26m |  |  |  |
+| apll_parents | mt8135 | clk26m | apll_ck | apll_d4 | apll_d8 | apll_d16 | apll_d24 |  |  |  |  |  |  |  |  |  |  |
 | arm_db_main_parents | mt7981 | cb_cksq_40m | cb_net2_d6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | asm_l_parents | mt2712 | clk26m | univpll2_d4 | univpll2_d2 | syspll_d5 |  |  |  |  |  |  |  |  |  |  |  |  |
 | asm_l_parents | mt7622 | clkxtal | syspll_d5 | univpll2_d2 | univpll2_d4 |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -53,6 +54,7 @@
 | aud_intbus_parents | mt6797 | clk26m | syspll1_d4 | syspll4_d2 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | aud_intbus_parents | mt7622 | clkxtal | syspll1_d4 | syspll4_d2 | syspll3_d2 |  |  |  |  |  |  |  |  |  |  |  |  |
 | aud_intbus_parents | mt7629 | clkxtal | syspll1_d4 | syspll4_d2 | dmpll_d4 |  |  |  |  |  |  |  |  |  |  |  |  |
+| aud_intbus_parents | mt8135 | clk26m | syspll_d6 | univpll_d10 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | aud_intbus_sel_parents | mt6735 | clk26m | syspll1_d4 | syspll4_d2 | dmpll_d4 |  |  |  |  |  |  |  |  |  |  |  |  |
 | aud_l_parents | mt7981 | cb_cksq_40m | cb_apll2_196m | m_d8_d2 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | aud_l_parents | mt7988 | top_xtal | apll2 | mpll_d8_d2 |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -69,6 +71,7 @@
 | audio_parents | mt6797 | clk26m | syspll3_d4 | syspll4_d4 | syspll1_d16 |  |  |  |  |  |  |  |  |  |  |  |  |
 | audio_parents | mt7622 | clkxtal | syspll3_d4 | syspll4_d4 | univpll1_d16 |  |  |  |  |  |  |  |  |  |  |  |  |
 | audio_parents | mt7629 | clkxtal | syspll3_d4 | syspll4_d4 | syspll1_d16 |  |  |  |  |  |  |  |  |  |  |  |  |
+| audio_parents | mt8135 | clk26m | syspll_d24 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | audio_sel_parents | mt6735 | clk26m | syspll3_d4 | syspll4_d4 | syspll1_d16 |  |  |  |  |  |  |  |  |  |  |  |  |
 | audull_vtx_parents | mt2712 | d2a_ulclk_6p5m | clkaud_ext_i_0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | axi_infra_parents | mt7988 | top_xtal | net1pll_d8_d2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -82,10 +85,12 @@
 | axi_parents | mt6797 | clk26m | syspll_d7 | ulposc_axi_ck_mux |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | axi_parents | mt7622 | clkxtal | syspll1_d2 | syspll_d5 | syspll1_d4 | univpll_d5 | univpll2_d2 | univpll_d7 |  |  |  |  |  |  |  |  |  |
 | axi_parents | mt7629 | clkxtal | syspll1_d2 | syspll_d5 | syspll1_d4 | univpll_d5 | univpll2_d2 | univpll_d7 | dmpll_ck |  |  |  |  |  |  |  |  |
+| axi_parents | mt8135 | clk26m | syspll_d3 | syspll_d4 | syspll_d6 | univpll_d5 | univpll2_d2 | syspll_d3p5 |  |  |  |  |  |  |  |  |  |
 | axi_sel_parents | mt6735 | clk26m | syspll1_d2 | syspll_d5 | syspll1_d4 | univpll_d5 | univpll2_d2 | dmpll | dmpll_d2 |  |  |  |  |  |  |  |  |
 | bsi_spi_parents | mt6797 | clk26m | syspll_d3_d3 | syspll1_d4 | syspll_d7 |  |  |  |  |  |  |  |  |  |  |  |  |
 | bus_tops_parents | mt7988 | top_xtal | net1pll_d5 | net2pll_d2 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | cam_parents | mt6779 | clk26m | mainpll_d2 | mmpll_d6 | mainpll_d3 | mmpll_d7 | univpll_d3 | mmpll_d5_d2 | adsppll_d5 | tvdpll_mainpll_d2_ck | univpll_d3_d2 |  |  |  |  |  |  |
+| cam_parents | mt8135 | clk26m | syspll_d3 | syspll_d3p5 | syspll_d4 | univpll_d5 | univpll2_d2 | univpll_d7 | univpll1_d4 |  |  |  |  |  |  |  |  |
 | camtg | mt6797 | clk26m | univpll_d26 | univpll2_d2 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | camtg2_parents | mt6779 | clk26m | univpll_192m_d8 | univpll_d3_d8 | univpll_192m_d4 | univpll_d3_d16 | csw_f26m_ck_d2 | univpll_192m_d16 | univpll_192m_d32 |  |  |  |  |  |  |  |  |
 | camtg3_parents | mt6779 | clk26m | univpll_192m_d8 | univpll_d3_d8 | univpll_192m_d4 | univpll_d3_d16 | csw_f26m_ck_d2 | univpll_192m_d16 | univpll_192m_d32 |  |  |  |  |  |  |  |  |
@@ -96,11 +101,13 @@
 | camtg_parents | mt6765 | clk26m | usb20_192m_d8 | univpll2_d8 | usb20_192m_d4 | univpll2_d32 | usb20_192m_d16 | usb20_192m_d32 |  |  |  |  |  |  |  |  |  |
 | camtg_parents | mt6779 | clk26m | univpll_192m_d8 | univpll_d3_d8 | univpll_192m_d4 | univpll_d3_d16 | csw_f26m_ck_d2 | univpll_192m_d16 | univpll_192m_d32 |  |  |  |  |  |  |  |  |
 | camtg_parents | mt6795 | clk26m | univpll_d26 | univpll2_d2 | syspll3_d2 | syspll3_d4 | univpll1_d4 | dmpll_d8 |  |  |  |  |  |  |  |  |  |
+| camtg_parents | mt8135 | clk26m | univpll_d26 | univpll1_d6 | syspll_d16 | syspll_d8 |  |  |  |  |  |  |  |  |  |  |  |
 | camtg_sel_parents | mt6735 | clk26m | univpll_d26 | univpll2_d2 | syspll3_d2 | syspll3_d4 | msdcpll_d4 |  |  |  |  |  |  |  |  |  |  |
 | camtm_parents | mt6765 | clk26m | univpll1_d4 | univpll1_d2 | univpll2_d2 |  |  |  |  |  |  |  |  |  |  |  |  |
 | camtm_parents | mt6779 | clk26m | univpll_d7 | univpll_d3_d2 | univpll_d2_d2 |  |  |  |  |  |  |  |  |  |  |  |  |
 | cci400_parents | mt2712 | clk26m | vencpll_ck | armca35pll_600m | armca35pll_400m | univpll_d2 | syspll_d2 | msdcpll_ck | univpll_d3 |  |  |  |  |  |  |  |  |
 | cci400_parents | mt6795 | clk26m | vencpll_ck | clk26m | clk26m | univpll_d2 | syspll_d2 | msdcpll_ck | dmpll_ck |  |  |  |  |  |  |  |  |
+| cci_parents | mt8135 | clk26m | mainpll_537p3m | univpll_d3 | syspll_d2p5 | syspll_d3 | syspll_d5 |  |  |  |  |  |  |  |  |  |  |
 | ccu_parents | mt6779 | clk26m | mainpll_d2 | mmpll_d6 | mainpll_d3 | mmpll_d7 | univpll_d3 | mmpll_d5_d2 | mainpll_d2_d2 | adsppll_d5 | univpll_d3_d2 |  |  |  |  |  |  |
 | clk_8bdac_parents | mt2701 | 32k_internal | 8bdac_ck | clk26m | clk26m |  |  |  |  |  |  |  |  |  |  |  |  |
 | cmsys_parents | mt2701 | clk26m | syspll1_d2 | univpll1_d2 | univpll_d5 | syspll_d5 | syspll2_d2 | syspll1_d4 | syspll3_d2 | syspll2_d4 | syspll1_d8 | clk26m | clk26m | clk26m | clk26m | clk26m |  |
@@ -115,8 +122,10 @@
 | ddrphycfg_parents | mt6797 | clk26m | syspll3_d2 | syspll2_d4 | syspll1_d8 |  |  |  |  |  |  |  |  |  |  |  |  |
 | ddrphycfg_parents | mt7622 | clkxtal | syspll1_d8 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | ddrphycfg_parents | mt7629 | clkxtal | syspll1_d8 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| ddrphycfg_parents | mt8135 | clk26m | axi_sel | syspll_d12 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | di_parents | mt2701 | clk26m | tvd2pll_ck | tvd2pll_d2 | clk26m |  |  |  |  |  |  |  |  |  |  |  |  |
 | di_parents | mt2712 | clk26m | tvdpll_d2 | tvdpll_d4 | tvdpll_d8 | vencpll_ck | vencpll_d2 | cvbs | cvbs_d2 |  |  |  |  |  |  |  |  |
+| disp_parents | mt8135 | clk26m | syspll_d3p5 | syspll_d3 | univpll2_d2 | univpll_d5 | univpll1_d2 | lvdspll | vdecpll |  |  |  |  |  |  |  |  |
 | disp_pwm_parents | mt6765 | clk26m | univpll2_d4 | ulposc1_d2 | ulposc1_d8 |  |  |  |  |  |  |  |  |  |  |  |  |
 | disppwm_parents | mt6779 | clk26m | univpll_d3_d4 | osc_d2 | osc_d4 | osc_d16 |  |  |  |  |  |  |  |  |  |  |  |
 | disppwm_sel_parents | mt6735 | clk26m | univpll2_d4 | syspll4_d2_d8 | ad_sys_26m_ck |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -127,8 +136,10 @@
 | dpi0_parents | mt6797 | clk26m | tvdpll_d2 | tvdpll_d4 | tvdpll_d8 | tvdpll_d16 | clk26m | clk26m |  |  |  |  |  |  |  |  |  |
 | dpi0_sel_parents | mt6735 | clk26m | tvdpll | tvdpll_d2 | tvdpll_d4 | dpi_ck |  |  |  |  |  |  |  |  |  |  |  |
 | dpi1_parents | mt2701 | clk26m | tvdpll_ck | tvdpll_d2 | tvdpll_d4 |  |  |  |  |  |  |  |  |  |  |  |  |
+| dpi1_parents | mt8135 | clk26m | tvhdmi_h_ck | tvhdmi_d2 | tvhdmi_d4 |  |  |  |  |  |  |  |  |  |  |  |  |
 | dpilvds1_parents | mt2712 | clk26m | lvdspll2_ck | lvdspll2_d2 | lvdspll2_d4 | lvdspll2_d8 | clkfpc |  |  |  |  |  |  |  |  |  |  |
 | dpilvds_parents | mt2712 | clk26m | lvdspll_ck | lvdspll_d2 | lvdspll_d4 | lvdspll_d8 | clkfpc |  |  |  |  |  |  |  |  |  |  |
+| dpilvds_parents | mt8135 | clk26m | lvdspll | lvdspll_d2 | lvdspll_d4 | lvdspll_d8 |  |  |  |  |  |  |  |  |  |  |  |
 | dpmaif_parents | mt6779 | clk26m | univpll_d2_d4 | mainpll_d3 | mainpll_d2_d2 | univpll_d2_d2 | univpll_d3 |  |  |  |  |  |  |  |  |  |  |
 | dramc_md32_parents | mt7981 | cb_cksq_40m | cb_m_d2 | cb_wedmcu_208m |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | dramc_md32_parents | mt7988 | top_xtal | mpll_d2 | wedmcupll |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -160,16 +171,19 @@
 | f10m_ref_parents | mt7629 | clkxtal | sgmiipll_d2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | f52m_mfg_parents | mt6779 | clk26m | univpll_d3_d2 | univpll_d3_d4 | univpll_d3_d8 |  |  |  |  |  |  |  |  |  |  |  |  |
 | faes_ufsfde_parents | mt6779 | clk26m | mainpll_d2 | mainpll_d2_d2 | mainpll_d3 | mainpll_d2_d4 | univpll_d3 |  |  |  |  |  |  |  |  |  |  |
+| fix_parents | mt8135 | rtc32k | clk26m | univpll_d5 | univpll_d7 | univpll1_d2 | univpll1_d4 | univpll1_d6 | univpll1_d8 |  |  |  |  |  |  |  |  |
 | flash_parents | mt2701 | clk26m_d8 | clk26m | syspll2_d8 | syspll3_d4 | univpll3_d4 | syspll4_d2 | syspll2_d4 | univpll2_d4 |  |  |  |  |  |  |  |  |
 | flash_parents | mt7622 | clkxtal | univpll_d80_d4 | syspll2_d8 | syspll3_d4 | univpll3_d4 | univpll1_d8 | syspll2_d4 | univpll2_d4 |  |  |  |  |  |  |  |  |
 | flash_parents | mt7629 | clkxtal | univpll_d80_d4 | syspll2_d8 | syspll3_d4 | univpll3_d4 | univpll1_d8 | syspll2_d4 | univpll2_d4 |  |  |  |  |  |  |  |  |
 | fpwrap_ulposc_parents | mt6779 | osc_d10 | clk26m | osc_d4 | osc_d8 | osc_d16 |  |  |  |  |  |  |  |  |  |  |  |
 | fufs_parents | mt6779 | clk26m | mainpll_d2_d4 | mainpll_d2_d8 | mainpll_d2_d16 |  |  |  |  |  |  |  |  |  |  |  |  |
 | gcpu_parents | mt2712 | clk26m | syspll_d3 | syspll1_d2 | univpll1_d2 | univpll_d5 | univpll3_d2 | univpll_d3 |  |  |  |  |  |  |  |  |  |
+| gcpu_parents | mt8135 | clk26m | syspll_d4 | univpll_d7 | syspll_d5 | syspll_d6 |  |  |  |  |  |  |  |  |  |  |  |
 | gpt10m_parents | mt7629 | clkxtal | clkxtal_d4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | hdcp_24m_parents | mt2712 | clk26m | univpll_d26 | univpll_d52 | univpll2_d8 |  |  |  |  |  |  |  |  |  |  |  |  |
 | hdcp_parents | mt2712 | clk26m | syspll4_d2 | syspll3_d4 | univpll2_d4 |  |  |  |  |  |  |  |  |  |  |  |  |
 | hdmi_parents | mt2701 | clk26m | hdmipll_ck | hdmipll_d2 | hdmipll_d3 |  |  |  |  |  |  |  |  |  |  |  |  |
+| hdmipll_parents | mt8135 | clk26m | hdmitx_clkdig_cts | hdmitx_clkdig_d2 | hdmitx_clkdig_d3 |  |  |  |  |  |  |  |  |  |  |  |  |
 | hdmirx_bist_parents | mt2701 | clk26m | syspll_d3 | clk26m | syspll1_d16 | syspll4_d2 | syspll1_d4 | vencpll_ck | clk26m |  |  |  |  |  |  |  |  |
 | hdmirx_parents | mt2701 | clk26m | univpll_d52 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | hif_parents | mt7629 | clkxtal | syspll1_d2 | univpll1_d2 | syspll1_d4 | univpll_d5 | clk_null | univpll_d7 |  |  |  |  |  |  |  |  |  |
@@ -192,9 +206,11 @@
 | ipu_if_parents | mt6779 | clk26m | univpll_d3_d8 | univpll_d3_d4 | mainpll_d2_d4 | univpll_d3_d2 | mainpll_d2_d2 | univpll_d2_d2 | mainpll_d3 | univpll_d3 | mmpll_d7 | mmpll_d6 | adsppll_d5 | tvdpll_ck | tvdpll_mainpll_d2_ck | univpll_d2 | adsppll_d4 |
 | irda_parents | mt2712 | clk26m | univpll2_d4 | syspll2_d4 | univpll2_d8 |  |  |  |  |  |  |  |  |  |  |  |  |
 | irda_parents | mt6795 | clk26m | univpll2_d4 | syspll2_d4 | dmpll_d8 |  |  |  |  |  |  |  |  |  |  |  |  |
+| irda_parents | mt8135 | clk26m | univpll2_d8 | univpll1_d6 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | irda_sel_parents | mt6735 | clk26m | univpll2_d4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | irrx_parents | mt7629 | clkxtal | syspll4_d16 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | irtx_sel_parents | mt6735 | clk26m | ad_sys_26m_ck |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| jpg_parents | mt8135 | clk26m | syspll_d5 | syspll_d4 | syspll_d3 | univpll_d7 | univpll2_d2 | univpll_d5 |  |  |  |  |  |  |  |  |  |
 | jpgdec_parents | mt2712 | clk26m | univpll_d3 | tvdpll_429m | vencpll_ck | syspll_d3 | vcodecpll_ck | univpll1_d2 | armca35pll_400m | tvdpll_429m_d2 | tvdpll_429m_d4 |  |  |  |  |  |  |
 | macsec_parents | mt7988 | top_xtal | sgmpll | net1pll_d8 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mcusys_backup_625m_parents | mt7988 | top_xtal | net1pll_d4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -206,6 +222,7 @@
 | mem_parents | mt6795 | clk26m | dmpll_ck |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mem_parents | mt7622 | clkxtal | dmpll_ck |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mem_parents | mt7629 | clkxtal | dmpll_ck |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mem_parents | mt8135 | clk26m | clkph_mck |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mem_sel_parents | mt6735 | clk26m | dmpll |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mfg13m_sel_parents | mt6735 | clk26m | ad_sys_26m_d2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mfg_52m_parents | mt6797 | clk26m | univpll2_d8 | univpll2_d4 | univpll2_d4 |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -215,6 +232,7 @@
 | mfg_parents | mt6779 | clk26m | mfgpll_ck | univpll_d3 | mainpll_d5 |  |  |  |  |  |  |  |  |  |  |  |  |
 | mfg_parents | mt6795 | clk26m | mmpll_ck | dmpll_ck | clk26m | clk26m | clk26m | clk26m | clk26m | clk26m | syspll_d3 | syspll1_d2 | syspll_d5 | univpll_d3 | univpll1_d2 | univpll_d5 | univpll2_d2 |
 | mfg_parents | mt6797 | clk26m | mfgpll_ck | syspll_d3 | univpll_d3 |  |  |  |  |  |  |  |  |  |  |  |  |
+| mfg_parents | mt8135 | clk26m | univpll1_d4 | syspll_d2 | syspll_d2p5 | syspll_d3 | univpll_d5 | univpll1_d2 | mmpll_d2 | mmpll_d3 | mmpll_d4 | mmpll_d5 | mmpll_d6 | mmpll_d7 |  |  |  |
 | mfg_sel_parents | mt6735 | clk26m | mmpll | clk26m | clk26m | clk26m | clk26m | clk26m | clk26m | clk26m | syspll_d3 | syspll1_d2 | syspll_d5 | univpll_d3 | univpll1_d2 |  |  |
 | mjc_parents | mt6795 | clk26m | univpll_d3 | vcodecpll_ck | tvdpll_445p5m | vencpll_d2 | syspll_d3 | univpll1_d2 | syspll_d5 | syspll1_d2 | univpll_d5 | univpll2_d2 | dmpll_ck |  |  |  |  |
 | mjc_parents | mt6797 | clk26m | imgpll_ck | univpll_d5 | syspll1_d2 |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -243,6 +261,7 @@
 | msdc30_3_parents | mt6795 | clk26m | univpll2_d2 | msdcpll_d4 | univpll1_d4 | syspll2_d2 | syspll_d7 | univpll_d7 | vencpll_d4 |  |  |  |  |  |  |  |  |
 | msdc30_3_sel_parents | mt6735 | clk26m | univpll2_d2 | msdcpll_d4 | syspll2_d2 | syspll1_d4 | univpll1_d4 | univpll_d26 | msdcpll_d16 | syspll2_d4 |  |  |  |  |  |  |  |
 | msdc30_parents | mt2701 | clk26m | msdcpll_d2 | syspll2_d2 | syspll1_d4 | univpll1_d4 | univpll2_d4 |  |  |  |  |  |  |  |  |  |  |
+| msdc30_parents | mt8135 | clk26m | syspll_d6 | syspll_d5 | univpll1_d4 | univpll2_d4 | msdcpll |  |  |  |  |  |  |  |  |  |  |
 | msdc50_0_h_parents | mt2712 | clk26m | syspll1_d2 | syspll2_d2 | syspll4_d2 | univpll_d5 | univpll1_d4 |  |  |  |  |  |  |  |  |  |  |
 | msdc50_0_h_parents | mt6795 | clk26m | syspll1_d2 | syspll2_d2 | syspll4_d2 | univpll_d5 | univpll1_d4 |  |  |  |  |  |  |  |  |  |  |
 | msdc50_0_hclk_parents | mt6797 | clk26m | syspll1_d2 | syspll2_d2 | syspll4_d2 |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -287,6 +306,7 @@
 | pmicspi_parents | mt6797 | clk26m | univpll_d26 | syspll3_d4 | syspll1_d8 | ulposc_d4 | ulposc_d8 | syspll2_d8 |  |  |  |  |  |  |  |  |  |
 | pmicspi_parents | mt7622 | clkxtal | clk_null | clk_null | clk_null | clk_null | univpll2_d16 |  |  |  |  |  |  |  |  |  |  |
 | pmicspi_parents | mt7629 | clkxtal | syspll1_d8 | syspll3_d4 | syspll1_d16 | univpll3_d4 | clkxtal | univpll2_d4 | dmpll_d8 |  |  |  |  |  |  |  |  |
+| pmicspi_parents | mt8135 | clk26m | univpll2_d6 | syspll_d8 | syspll_d10 | univpll1_d10 | mempll_mck_d4 | univpll_d26 | syspll_d24 |  |  |  |  |  |  |  |  |
 | pmicspi_sel_parents | mt6735 | clk26m | syspll1_d8 | syspll3_d4 | syspll1_d16 | univpll3_d4 | univpll_d26 | dmpll_d4 | dmpll_d8 |  |  |  |  |  |  |  |  |
 | pwm_parents | mt2701 | clk26m | univpll2_d4 | univpll3_d2 | univpll1_d4 |  |  |  |  |  |  |  |  |  |  |  |  |
 | pwm_parents | mt2712 | clk26m | univpll2_d4 | univpll3_d2 | univpll1_d4 |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -320,6 +340,8 @@
 | sgm_0_parents | mt7988 | top_xtal | sgmpll |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | sgm_325m_parents | mt7981 | cb_cksq_40m | cb_sgm_325m |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | sgm_reg_parents | mt7981 | cb_cksq_40m | cb_net2_d4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| smi_mfg_as_parents | mt8135 | clk26m | smi_sel | mfg_sel | mem_sel |  |  |  |  |  |  |  |  |  |  |  |  |
+| smi_parents | mt8135 | clk26m | clkph_mck | syspll_d2p5 | syspll_d3 | syspll_d8 | univpll_d5 | univpll1_d2 | univpll1_d6 | mmpll_d3 | mmpll_d4 | mmpll_d5 | mmpll_d6 | mmpll_d7 | vdecpll | lvdspll |  |
 | spi0_parents | mt7622 | clkxtal | syspll3_d2 | clkxtal | syspll2_d4 | syspll4_d2 | univpll2_d4 | univpll1_d8 | clkxtal |  |  |  |  |  |  |  |  |
 | spi0_parents | mt7629 | clkxtal | syspll3_d2 | clkxtal | syspll2_d4 | syspll4_d2 | univpll2_d4 | univpll1_d8 | clkxtal |  |  |  |  |  |  |  |  |
 | spi1_parents | mt7622 | clkxtal | syspll3_d2 | clkxtal | syspll4_d4 | syspll4_d2 | univpll2_d4 | univpll1_d8 | clkxtal |  |  |  |  |  |  |  |  |
@@ -332,6 +354,7 @@
 | spi_parents | mt6797 | clk26m | syspll3_d2 | syspll2_d4 | ulposc_spi_ck_mux |  |  |  |  |  |  |  |  |  |  |  |  |
 | spi_parents | mt7981 | cb_cksq_40m | cb_m_d2 | cb_mm_d4 | net1_d8_d2 | cb_net2_d6 | net1_d5_d4 | cb_m_d4 | net1_d8_d4 |  |  |  |  |  |  |  |  |
 | spi_parents | mt7988 | top_xtal | mpll_d2 | mmpll_d4 | net1pll_d8_d2 | net2pll_d6 | net1pll_d5_d4 | mpll_d4 | net1pll_d8_d4 |  |  |  |  |  |  |  |  |
+| spi_parents | mt8135 | clk26m | syspll_d6 | syspll_d8 | syspll_d10 | univpll1_d6 | univpll1_d8 |  |  |  |  |  |  |  |  |  |  |
 | spi_sel_parents | mt6735 | clk26m | syspll3_d2 | msdcpll_d8 | syspll2_d4 | syspll4_d2 | univpll2_d4 | univpll1_d8 |  |  |  |  |  |  |  |  |  |
 | spinfi_parents | mt7981 | cksq_40m_d2 | cb_cksq_40m | net1_d5_d4 | cb_m_d4 | cb_mm_d8 | net1_d8_d4 | mm_d6_d2 | cb_m_d8 |  |  |  |  |  |  |  |  |
 | spinfi_parents | mt7988 | top_xtal_d2 | top_xtal | net1pll_d5_d4 | mpll_d4 | mmpll_d8 | net1pll_d8_d4 | mmpll_d6_d2 | mpll_d8 |  |  |  |  |  |  |  |  |
@@ -362,6 +385,7 @@
 | uart_parents | mt7629 | clkxtal | univpll2_d8 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | uart_parents | mt7981 | cb_cksq_40m | cb_m_d8 | m_d8_d2 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | uart_parents | mt7988 | top_xtal | mpll_d8 | mpll_d8_d2 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| uart_parents | mt8135 | clk26m | univpll2_d8 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | uart_sel_parents | mt6735 | clk26m | univpll2_d8 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | ulposc_axi_ck_mux_parents | mt6797 | syspll1_d4 | ulposc_axi_ck_mux_pre |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | ulposc_axi_ck_mux_pre_parents | mt6797 | ulposc_d2 | ulposc_d3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -373,6 +397,7 @@
 | usb20_parents | mt6797 | clk26m | univpll1_d8 | syspll4_d2 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | usb20_parents | mt7622 | clkxtal | univpll3_d4 | syspll1_d8 | clkxtal |  |  |  |  |  |  |  |  |  |  |  |  |
 | usb20_parents | mt7629 | clkxtal | univpll3_d4 | syspll1_d8 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| usb20_parents | mt8135 | clk26m | univpll2_d6 | univpll1_d10 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | usb20_sel_parents | mt6735 | clk26m | univpll1_d8 | univpll3_d4 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | usb30_parents | mt2712 | clk26m | univpll3_d2 | univpll3_d4 | univpll2_d4 |  |  |  |  |  |  |  |  |  |  |  |  |
 | usb30_parents | mt6795 | clk26m | univpll3_d2 | usb_syspll_125m | univpll2_d4 |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -386,8 +411,10 @@
 | vdec_parents | mt6779 | clk26m | univpll_d2_d4 | mainpll_d3 | univpll_d2_d2 | mainpll_d2_d2 | univpll_d3 | univpll_d5 | univpll_d5_d2 | mainpll_d2 | univpll_d2 | univpll_192m_d2 |  |  |  |  |  |
 | vdec_parents | mt6795 | clk26m | vcodecpll_ck | tvdpll_445p5m | univpll_d3 | vencpll_d2 | syspll_d3 | univpll1_d2 | mmpll_d2 | dmpll_d2 | dmpll_d4 |  |  |  |  |  |  |
 | vdec_parents | mt6797 | clk26m | vdecpll_ck | imgpll_ck | syspll_d3 | univpll_d5 | clk26m | clk26m |  |  |  |  |  |  |  |  |  |
+| vdec_parents | mt8135 | clk26m | vdecpll | clkph_mck | syspll_d2p5 | syspll_d3 | syspll_d3p5 | syspll_d4 | syspll_d5 | syspll_d6 | syspll_d8 | univpll1_d2 | univpll2_d2 | univpll_d7 | univpll_d10 | univpll2_d4 | lvdspll |
 | vdec_sel_parents | mt6735 | clk26m | syspll1_d2 | syspll_d5 | syspll1_d4 | univpll_d5 | syspll_d2 | syspll2_d2 | msdcpll_d2 |  |  |  |  |  |  |  |  |
 | venc_parents | mt2712 | clk26m | univpll1_d2 | mmpll_d2 | tvdpll_d2 | syspll1_d2 | univpll_d5 | vcodecpll_d2 | univpll2_d2 | syspll3_d2 |  |  |  |  |  |  |  |
 | venc_parents | mt6779 | clk26m | mmpll_d7 | mainpll_d3 | univpll_d2_d2 | mainpll_d2_d2 | univpll_d3 | mmpll_d6 | mainpll_d5 | mainpll_d3_d2 | mmpll_d4_d2 | univpll_d2_d4 | mmpll_d5 | univpll_192m_d2 |  |  |  |
 | venc_parents | mt6795 | clk26m | vcodecpll_ck | tvdpll_445p5m | univpll_d3 | vencpll_d2 | syspll_d3 | univpll1_d2 | univpll2_d2 | dmpll_d2 | dmpll_d4 |  |  |  |  |  |  |
 | venc_parents | mt6797 | clk26m | codecpll_ck | syspll_d3 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| venc_parents | mt8135 | clk26m | syspll_d3 | syspll_d8 | univpll_d5 | univpll1_d6 | mmpll_d4 | mmpll_d5 | mmpll_d6 |  |  |  |  |  |  |  |  |
