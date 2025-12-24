@@ -1,3 +1,8 @@
+goto: https://akku1139.github.io/misc/mtk-mux/
+
+<details>
+<summary>raw table</summary>
+```
 | Group | SoC | Parent 1 | Parent 2 | Parent 3 | Parent 4 | Parent 5 | Parent 6 | Parent 7 | Parent 8 | Parent 9 | Parent 10 | Parent 11 | Parent 12 | Parent 13 | Parent 14 | Parent 15 | Parent 16 | Parent 17 | Parent 18 | Parent 19 | Parent 20 | Parent 21 | Parent 22 | Parent 23 | Parent 24 | Parent 25 | Parent 26 | Parent 27 | Parent 28 | Parent 29 | Parent 30 | Parent 31 | Parent 32 | Parent 33 | Parent 34 | Parent 35 | Parent 36 | Parent 37 | Parent 38 | Parent 39 | Parent 40 | Parent 41 | Parent 42 | Parent 43 | Parent 44 | Parent 45 | Parent 46 | Parent 47 | Parent 48 | Parent 49 | Parent 50 | Parent 51 | Parent 52 | Parent 53 | Parent 54 | Parent 55 | Parent 56 | Parent 57 | Parent 58 | Parent 59 | Parent 60 | Parent 61 | Parent 62 | Parent 63 | Parent 64 | Parent 65 | Parent 66 | Parent 67 | Parent 68 | Parent 69 | Parent 70 | Parent 71 | Parent 72 | Parent 73 | Parent 74 | Parent 75 | Parent 76 | Parent 77 | Parent 78 | Parent 79 | Parent 80 | Parent 81 | Parent 82 | Parent 83 | Parent 84 | Parent 85 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | a1sys_hp_parents | mt2712 | clk26m | apll1_ck | apll1_d2 | apll1_d4 | apll1_d8 | apll1_d3 |
@@ -936,3 +941,5 @@
 | wpe_parents | mt8186 | clk26m | univpll_d3_d2 | mainpll_d5 | univpll_d5 | univpll_d2_d2 | mainpll_d3 | univpll_d3 | mainpll_d2 | mmpll |
 | wpe_vpp_parents | mt8188 | clk26m | mainpll_d5_d2 | mmpll_d6_d2 | univpll_d5_d2 | mainpll_d4_d2 | univpll_d4_d2 | mmpll_d4_d2 | mainpll_d6 | mmpll_d7 | univpll_d6 | mainpll_d5 | univpll_d5 | mainpll_d4 | tvdpll1 | univpll_d4 |
 | wpe_vpp_parents | mt8195 | clk26m | mainpll_d5_d2 | mmpll_d6_d2 | univpll_d5_d2 | mainpll_d4_d2 | univpll_d4_d2 | mmpll_d4_d2 | mainpll_d6 | mmpll_d7 | univpll_d6 | mainpll_d5 | univpll_d5 | mainpll_d4 | tvdpll1 | univpll_d4 |
+```
+</details>
