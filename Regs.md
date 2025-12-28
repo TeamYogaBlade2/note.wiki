@@ -1,0 +1,1 @@
+https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-new/blob/2786f5ec4b1ce613ce68de2886e68820154f0e4e/mediatek/platform/mt6589/kernel/core/include/mach/mt_dcm.h
