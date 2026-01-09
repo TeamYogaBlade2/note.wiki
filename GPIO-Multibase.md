@@ -1,1 +1,1 @@
-find `mt_gpio.c` `mt_gpio_base.h`
+only MT6589?
