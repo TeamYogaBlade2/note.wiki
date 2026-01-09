@@ -29,16 +29,16 @@ https://github.com/arzam16/mt6577_kernel_Acer_B1_A71
 https://github.com/4Fwolf/signal75-kernel-3.10.61
 
 
-## MT6570
+## MT6570 / MT6580
+### 3.18.79
+
+https://github.com/jmpfbmx/android_kernel_archos_ac50fnev2
 
 
 ## MT6571
 
 
 ## MT6572 / MT6572M
-
-
-## MT6580
 
 
 ## MT6582 / MT6582M
