@@ -1,7 +1,7 @@
 ## MT6515
 
 
-## MT6575 / MT6575M / MT6517 / MT6517T / MT6577
+## MT6575 / MT6575M / MT6517 / MT6517T / MT6577 / MT8317
 ### 3.0.13
 
 https://github.com/Demeterp/w732_kernel_src
@@ -29,7 +29,7 @@ https://github.com/arzam16/mt6577_kernel_Acer_B1_A71
 https://github.com/4Fwolf/signal75-kernel-3.10.61
 
 
-## MT6570 / MT6580
+## MT6570 / MT6580 / MT8321
 ### 3.18.79
 
 https://github.com/jmpfbmx/android_kernel_archos_ac50fnev2
@@ -58,7 +58,7 @@ https://github.com/orangepi-xunlong/OrangePi3G-iot_external
 https://github.com/ifxadi/kernel_s5201ap_kk
 
 
-## MT6582 / MT6582M
+## MT6582 / MT6582M / MT8382
 ### 3.4.67
 
 https://github.com/LineageOS/android_kernel_mediatek_sprout
@@ -82,7 +82,7 @@ https://github.com/varunchitre15/android_kernel_mediatek_sprout
 ## MT6591
 
 
-## MT6592 / MT6592M
+## MT6592 / MT6592M / MT8127?
 
 
 ## MT6595 / MT6595M
