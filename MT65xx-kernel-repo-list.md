@@ -20,6 +20,10 @@ https://github.com/4Fwolf/OT-5020D_kernel_3.4.0
 
 https://github.com/luckasfb/gs202-kernel-3.4.67
 
+### 3.4.113
+
+https://github.com/arzam16/mt6577_kernel_Acer_B1_A71
+
 ### 3.10.61
 
 https://github.com/4Fwolf/signal75-kernel-3.10.61
