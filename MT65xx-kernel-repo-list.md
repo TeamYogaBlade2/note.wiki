@@ -86,8 +86,17 @@ https://github.com/bq/aquaris-5/blob/aquaris-5
 https://github.com/bq/aquaris-5/blob/aquaris-5HD
 
 
+## MT8127
+### 3.10.54
+
+https://github.com/hexdump0815/linux-amazon-mediatek-mt8127-kernel-source/tree/austin-import
+https://github.com/hexdump0815/linux-amazon-mediatek-mt8127-kernel-source/tree/ford-import
+
 
 ## MT8135
+### 3.16.0
+
+https://github.com/djkurtz/chromiumos-third_party-kernel-mediatek
 
 
 ## MT6591
