@@ -7,7 +7,7 @@
 https://github.com/Demeterp/w732_kernel_src
 https://github.com/4Fwolf/gs202-kernel-3.0.13
 
-### 3.0.13 (vanilla style)
+### 3.0.13 (mergedmtk)
 
 https://github.com/npeacock/android_kernel_mediatek_mt6575
 
@@ -59,12 +59,16 @@ https://github.com/ifxadi/kernel_s5201ap_kk
 
 
 ## MT6582 / MT6582M / MT8382
-### 3.4.67
+### 3.4.67 (mergedmtk)
 
 https://github.com/LineageOS/android_kernel_mediatek_sprout
 https://github.com/CyanogenMod/android_kernel_mediatek_sprout
 
-### 3.10.57
+### 3.4.67
+
+https://github.com/bq/aquaris-E5
+
+### 3.10.57 (mergedmtk)
 
 https://github.com/LineageOS/android_kernel_mediatek_sprout/tree/cm-12.1
 https://github.com/varunchitre15/android_kernel_mediatek_sprout
@@ -74,6 +78,13 @@ https://github.com/varunchitre15/android_kernel_mediatek_sprout
 
 
 ## MT6589 / MT6589M / MT6589T / MT8125 / MT8389
+### 3.4.5
+
+### 3.4.67
+
+https://github.com/bq/aquaris-5/blob/aquaris-5
+https://github.com/bq/aquaris-5/blob/aquaris-5HD
+
 
 
 ## MT8135
