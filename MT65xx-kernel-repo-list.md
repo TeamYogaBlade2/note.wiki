@@ -1,7 +1,7 @@
 ## MT6515
 
 
-## MT6575 / MT6575M / MT6577
+## MT6575 / MT6575M / MT6517 / MT6517T / MT6577
 ### 3.0.13
 
 https://github.com/Demeterp/w732_kernel_src
