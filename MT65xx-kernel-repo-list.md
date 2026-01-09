@@ -33,7 +33,19 @@ https://github.com/4Fwolf/signal75-kernel-3.10.61
 ### 3.18.79
 
 https://github.com/jmpfbmx/android_kernel_archos_ac50fnev2
+https://github.com/parthibx24/android_kernel_wiko_k300
+https://github.com/rock12/kernel-3.18.79_x5
+https://github.com/Ruben1863/android_kernel_abeja_maya
+https://github.com/melekpro/android_kernel_MT6580_tecno_BA2
 
+### 3.18.117
+
+https://github.com/seluce/android_kernel_mt6580_3.18.117_x510
+https://github.com/AKB0N/android_kernel_mt6580_3.18.117_x510
+
+### 3.18.120 (community)
+
+https://github.com/Vgdn1942/android_kernel_mt6580_3.18.x
 
 ## MT6571
 
@@ -42,6 +54,15 @@ https://github.com/jmpfbmx/android_kernel_archos_ac50fnev2
 
 
 ## MT6582 / MT6582M
+### 3.4.67
+
+https://github.com/LineageOS/android_kernel_mediatek_sprout
+https://github.com/CyanogenMod/android_kernel_mediatek_sprout
+
+### 3.10.57
+
+https://github.com/LineageOS/android_kernel_mediatek_sprout/tree/cm-12.1
+https://github.com/varunchitre15/android_kernel_mediatek_sprout
 
 
 ## MT6588
