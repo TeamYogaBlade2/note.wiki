@@ -47,10 +47,15 @@ https://github.com/AKB0N/android_kernel_mt6580_3.18.117_x510
 
 https://github.com/Vgdn1942/android_kernel_mt6580_3.18.x
 
-## MT6571
+## MT6571 / MT6572 / MT6572M
+### unknown
 
+https://github.com/LIFECorp/mediatek
+https://github.com/orangepi-xunlong/OrangePi3G-iot_external
 
-## MT6572 / MT6572M
+### 3.4.67
+
+https://github.com/ifxadi/kernel_s5201ap_kk
 
 
 ## MT6582 / MT6582M
