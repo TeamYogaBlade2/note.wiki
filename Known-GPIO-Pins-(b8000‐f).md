@@ -1,3 +1,6 @@
+downstream looks correct!?!?!?
+https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/blob/main/mediatek/custom/lenovo89_tb_x10_jb2/kernel/dct/dct/cust_gpio_usage.h
+
 ## GPIO57 (`GPIO_OTG_IDDIG_EINT_PIN`)
 
 https://github.com/bq/aquaris-5/blob/bc1d0d0e35c969670e2d869001be944ad0c9c5e5/mediatek/platform/mt6589/kernel/drivers/usb20/usb20.c#L290
