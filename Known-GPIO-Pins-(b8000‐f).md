@@ -1,4 +1,4 @@
-downstream looks correct!?!?!?
+~~downstream looks correct!?!?!?~~
 https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/blob/main/mediatek/custom/lenovo89_tb_x10_jb2/kernel/dct/dct/cust_gpio_usage.h
 
 ## GPIO57 (`GPIO_OTG_IDDIG_EINT_PIN`)
