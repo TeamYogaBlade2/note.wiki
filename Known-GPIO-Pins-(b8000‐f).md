@@ -1,3 +1,7 @@
+## GPIO57 (`GPIO_OTG_IDDIG_EINT_PIN`)
+
+https://github.com/bq/aquaris-5/blob/bc1d0d0e35c969670e2d869001be944ad0c9c5e5/mediatek/platform/mt6589/kernel/drivers/usb20/usb20.c#L290
+
 ## GPIO73 (`GPIO_SPEAKER_EN_PIN`)
 
 [ref:GPIO142](#gpio142-gpio_receiver_en_pin)
