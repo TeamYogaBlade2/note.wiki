@@ -22,6 +22,27 @@ mt_eint_set_hw_debounce(0xa, 0x100);
 
 https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-new/blob/9cbc08db2835715f49ef0a1c032b218fbb707bd5/mediatek/platform/mt6589/kernel/drivers/accdet/accdet.c#L482
 
+## GPIO130 (`USB_DRVVBUS`)
+
+```
+130:50001101
+```
+
+```c
+	MTK_PIN(PINCTRL_PIN(130, "GPIO130"),
+		NULL, "mt6589",
+		MTK_EINT_FUNCTION(2, 133),
+		MTK_FUNCTION(0, "GPIO130"),
+		MTK_FUNCTION(1, "MSDC4_DAT0"),
+		MTK_FUNCTION(2, "EINT133"),
+		MTK_FUNCTION(4, "EXT_FRAME_SYNC"),
+		MTK_FUNCTION(5, "USB_DRVVBUS"),
+		MTK_FUNCTION(6, "MD_ABB_AFUNC_D[46]"),
+		MTK_FUNCTION(7, "LPTE")
+	),
+```
+https://github.com/TeamYogaBlade2/linux/blob/df344c4eaf4a71bcaa9df2127c439d15207a5a0d/drivers/pinctrl/mediatek/pinctrl-mtk-mt6589.h#L1301-L1311
+
 ## GPIO142 (`GPIO_RECEIVER_EN_PIN`)
 
 ```c
