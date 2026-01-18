@@ -1,5 +1,9 @@
-~~downstream looks correct!?!?!?~~
-https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/blob/main/mediatek/custom/lenovo89_tb_x10_jb2/kernel/dct/dct/cust_gpio_usage.h
+## How to find???
+
+1. reverse kernel binary (find `mt_set_gpio_mode` etc.), most correct.
+2. check [GPIO Pins](https://github.com/TeamYogaBlade2/note/wiki/GPIO-Pins) from downstream kernel
+
+fake defs: https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/blob/main/mediatek/custom/lenovo89_tb_x10_jb2/kernel/dct/dct/cust_gpio_usage.h
 
 ## GPIO57 (`GPIO_OTG_IDDIG_EINT_PIN`)
 
