@@ -15,6 +15,7 @@ https://github.com/npeacock/android_kernel_mediatek_mt6575
 
 https://github.com/4Fwolf/acer-z120-kernel-3.4.0
 https://github.com/4Fwolf/OT-5020D_kernel_3.4.0
+https://github.com/bq/aquaris-4
 
 ### 3.4.67
 
