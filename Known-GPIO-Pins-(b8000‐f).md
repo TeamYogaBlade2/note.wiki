@@ -3,6 +3,9 @@
 1. reverse kernel binary (find `mt_set_gpio_mode` etc.), most correct.
 2. check [GPIO Pins](https://github.com/TeamYogaBlade2/note/wiki/GPIO-Pins) from downstream kernel
 
+> b8000-f kitkat https://cloud.binary.ninja/bn/1a007dec-8b0b-41e4-84b3-1cb05c508bb9
+> ([issue comment](https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/issues/1#issuecomment-3263712835))
+
 fake defs: https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/blob/main/mediatek/custom/lenovo89_tb_x10_jb2/kernel/dct/dct/cust_gpio_usage.h
 
 ## GPIO57 (`GPIO_OTG_IDDIG_EINT_PIN`)
