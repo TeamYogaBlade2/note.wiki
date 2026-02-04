@@ -86,6 +86,10 @@ https://github.com/varunchitre15/android_kernel_mediatek_sprout
 https://github.com/bq/aquaris-5/blob/aquaris-5
 https://github.com/bq/aquaris-5/blob/aquaris-5HD
 
+## 3.4.101
+
+https://github.com/slfl/HUAWEI89_WE_KK_700
+
 
 ## MT8127
 ### 3.10.54
