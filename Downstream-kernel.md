@@ -47,6 +47,7 @@ misc-sd                  mtk_vibrator             swsusp-helper
 ~ #
 ```
 
+<details><summary>`ls -l /sys/bus/platform/drivers/*`</summary>
 ```
 ~ # ls -l /sys/bus/platform/drivers/*
 /sys/bus/platform/drivers/Accdet_Driver:
@@ -746,6 +747,211 @@ lrwxrwxrwx    1 root     root             0 Jun 17 16:51 swsusp-helper -> ../../
 --w-------    1 root     root          4096 Jun 17 16:51 unbind
 ~ # 
 ```
+</summary>
+
+<details><summary>`ls /sys/class/*`</summary>
+```
+~ # ls /sys/class/*
+/sys/class/BOOT:
+BOOT
+
+/sys/class/CAM_CALdrv:
+CAM_CAL_DRV
+
+/sys/class/EEPROMdrv:
+dummy_eeprom
+
+/sys/class/M4U_device:
+M4U_device
+
+/sys/class/MTK_SMI:
+MTK_SMI
+
+/sys/class/MT_pmic_adc_cali:
+MT_pmic_adc_cali
+
+/sys/class/SysramDrv:
+camera-sysram
+
+/sys/class/accdet:
+accdet
+
+/sys/class/actuatordrv:
+FM50AF
+
+/sys/class/android_usb:
+android0        f_adb           f_eem           f_mass_storage  f_rndis
+f_accessory     f_audio_source  f_ffs           f_mtp
+f_acm           f_ecm           f_gser          f_ptp
+
+/sys/class/bdi:
+179:0      179:96     7:2        7:5        default    mtd-unmap
+179:32     7:0        7:3        7:6        mtd-romap
+179:64     7:1        7:4        7:7        mtd-rwmap
+
+/sys/class/block:
+loop0         loop4         mmcblk0       mmcblk0p2     mmcblk0p6     mmcblk1p1
+loop1         loop5         mmcblk0boot0  mmcblk0p3     mmcblk0p7     mmcblk1p2
+loop2         loop6         mmcblk0boot1  mmcblk0p4     mmcblk0p8
+loop3         loop7         mmcblk0p1     mmcblk0p5     mmcblk1
+
+/sys/class/btn:
+btn
+
+/sys/class/camera-pipemgr:
+camera-pipemgr
+
+/sys/class/dumchar:
+android    ebr1       logo       pmt        protect_s  uboot
+bmtpool    ebr2       mbr        preloader  recovery   usrdata
+bootimg    expdb      misc       pro_info   sec_ro
+cache      fac        nvram      protect_f  seccfg
+
+/sys/class/ext_display:
+ext_display
+
+/sys/class/firmware:
+timeout
+
+/sys/class/flashlightdrv:
+kd_camera_flashlight
+
+/sys/class/gpsdrv:
+gps
+
+/sys/class/graphics:
+fb0
+
+/sys/class/i2c-adapter:
+i2c-0  i2c-1  i2c-2  i2c-3  i2c-4  i2c-5  i2c-6
+
+/sys/class/ieee80211:
+
+/sys/class/input:
+event0  event1  event2  event3  input0  input1  input2  input3  mice    mouse0
+
+/sys/class/ispdrv:
+camera-isp
+
+/sys/class/leds:
+blue              green             red
+button-backlight  lcd-backlight     white
+
+/sys/class/mem:
+full     kmsg     null     random   urandom  zero
+
+/sys/class/misc:
+aed0                gsensor             msensor             touch
+aed1                hid-keyboard        mt_otg_test         tpd_em_log
+alarm               hwmsensor           mtfreqhopping       tun
+als_ps              ion                 mtgpio              uinput
+android_adb         led                 mtk-kpd             usb_accessory
+ashmem              log_events          mtp_usb             uvvp_hotplug
+binder              log_ksystem         network_latency     uvvp_pmic
+cpu_dma_latency     log_main            network_throughput  uvvp_vdec
+device-mapper       log_radio           pmic_wrap           xLog
+eac                 log_system          psaux               xt_qtaguid
+etm                 loop-control        snapshot
+fuse                misc-sd             sw_sync
+
+/sys/class/mmc_host:
+mmc0  mmc1  mmc2
+
+/sys/class/mmp:
+mmp
+
+/sys/class/mtd:
+
+/sys/class/mtk-adc-cali:
+mtk-adc-cali
+
+/sys/class/mtk_almk:
+mtk_almk
+
+/sys/class/mtk_disp:
+mtk_disp
+
+/sys/class/mtk_gdma:
+mtk_gdma
+
+/sys/class/mtk_gfmt:
+mtk_gfmt
+
+/sys/class/mtk_jpeg:
+mtk_jpeg
+
+/sys/class/mtkfb_vsync:
+mtkfb_vsync
+
+/sys/class/net:
+ifb0     ifb1     ip6tnl0  lo       sit0     tunl0
+
+/sys/class/power_supply:
+ac       battery  usb
+
+/sys/class/ppp:
+ppp
+
+/sys/class/rtc:
+rtc0
+
+/sys/class/scheddrv:
+mtk_sched
+
+/sys/class/scsi_device:
+
+/sys/class/scsi_disk:
+
+/sys/class/scsi_host:
+
+/sys/class/sensordrv:
+kd_camera_hw
+
+/sys/class/sensordrv2:
+kd_camera_hw_bus2
+
+/sys/class/sound:
+timer
+
+/sys/class/spi_master:
+spi0
+
+/sys/class/switch:
+h2w        hall       otg_state
+
+/sys/class/thermal:
+cooling_device0   cooling_device18  cooling_device27  cooling_device5
+cooling_device1   cooling_device19  cooling_device28  cooling_device6
+cooling_device10  cooling_device2   cooling_device29  cooling_device7
+cooling_device11  cooling_device20  cooling_device3   cooling_device8
+cooling_device12  cooling_device21  cooling_device30  cooling_device9
+cooling_device13  cooling_device22  cooling_device31  thermal_zone0
+cooling_device14  cooling_device23  cooling_device32  thermal_zone1
+cooling_device15  cooling_device24  cooling_device33  thermal_zone2
+cooling_device16  cooling_device25  cooling_device34  thermal_zone3
+cooling_device17  cooling_device26  cooling_device4
+
+/sys/class/timed_output:
+vibrator
+
+/sys/class/tty:
+console  ptyp3    ptyp8    ptypd    ttyGS1   ttyMT2   ttyp3    ttyp8    ttypd
+ptmx     ptyp4    ptyp9    ptype    ttyGS2   ttyMT3   ttyp4    ttyp9    ttype
+ptyp0    ptyp5    ptypa    ptypf    ttyGS3   ttyp0    ttyp5    ttypa    ttypf
+ptyp1    ptyp6    ptypb    tty      ttyMT0   ttyp1    ttyp6    ttypb
+ptyp2    ptyp7    ptypc    ttyGS0   ttyMT1   ttyp2    ttyp7    ttypc
+
+/sys/class/usb_device:
+usbdev1.1
+
+/sys/class/watchdog:
+watchdog
+
+/sys/class/xt_idletimer:
+timers
+~ #
+```
+</details>
 
 ## Binary Ninja
 
