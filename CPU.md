@@ -1,0 +1,29 @@
+(b8000 twrp)
+
+```
+~ # cat /proc/cpuinfo
+Processor	: ARMv7 Processor rev 2 (v7l)
+processor	: 0
+BogoMIPS	: 2439.94
+
+processor	: 1
+BogoMIPS	: 2447.96
+
+processor	: 2
+BogoMIPS	: 2447.96
+
+processor	: 3
+BogoMIPS	: 2447.96
+
+Features	: swp half thumb fastmult vfp edsp thumbee neon vfpv3 tls vfpv4 idiva idivt
+CPU implementer	: 0x41
+CPU architecture: 7
+CPU variant	: 0x0
+CPU part	: 0xc07
+CPU revision	: 2
+
+Hardware	: MT8389
+Revision	: 0000
+Serial		: 0000000000000000
+~ #
+```
