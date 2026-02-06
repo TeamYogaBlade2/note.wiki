@@ -44,6 +44,83 @@ leds-mt65xx              mtk_gdma                 slt_maxpower_loop_count
 lens_actuator            mtk_gfmt                 slt_memcpyL2_loop_count
 mem_bw_ctrl              mtk_jpeg                 slt_vfp_loop_count
 misc-sd                  mtk_vibrator             swsusp-helper
+~ #
+```
+
+```
+~ # ls -l /sys/bus/platform/drivers/mt-*
+/sys/bus/platform/drivers/mt-auxadc:
+--w-------    1 root     root          4096 Jun 17 16:49 bind
+lrwxrwxrwx    1 root     root             0 Jun 17 16:49 mt-auxadc -> ../../../../devices/platform/mt-auxadc
+--w-------    1 root     root          4096 Jun 17 16:49 uevent
+--w-------    1 root     root          4096 Jun 17 16:49 unbind
+
+/sys/bus/platform/drivers/mt-battery:
+--w-------    1 root     root          4096 Jun 17 16:49 bind
+lrwxrwxrwx    1 root     root             0 Jun 17 16:49 mt-battery -> ../../../../devices/platform/mt-battery
+--w-------    1 root     root          4096 Jun 17 16:49 uevent
+--w-------    1 root     root          4096 Jun 17 16:49 unbind
+
+/sys/bus/platform/drivers/mt-cpufreq:
+--w-------    1 root     root          4096 Jun 17 16:49 bind
+lrwxrwxrwx    1 root     root             0 Jun 17 16:49 mt-cpufreq -> ../../../../devices/platform/mt-cpufreq
+--w-------    1 root     root          4096 Jun 17 16:49 uevent
+--w-------    1 root     root          4096 Jun 17 16:49 unbind
+
+/sys/bus/platform/drivers/mt-freqhopping:
+--w-------    1 root     root          4096 Jun 17 16:49 bind
+lrwxrwxrwx    1 root     root             0 Jun 17 16:49 mt-freqhopping -> ../../../../devices/platform/mt-freqhopping
+--w-------    1 root     root          4096 Jun 17 16:49 uevent
+--w-------    1 root     root          4096 Jun 17 16:49 unbind
+
+/sys/bus/platform/drivers/mt-gpio:
+--w-------    1 root     root          4096 Jun 17 16:49 bind
+lrwxrwxrwx    1 root     root             0 Jun 17 16:49 mt-gpio -> ../../../../devices/platform/mt-gpio
+--w-------    1 root     root          4096 Jun 17 16:49 uevent
+--w-------    1 root     root          4096 Jun 17 16:49 unbind
+
+/sys/bus/platform/drivers/mt-i2c:
+--w-------    1 root     root          4096 Jun 17 16:49 bind
+lrwxrwxrwx    1 root     root             0 Jun 17 16:49 mt-i2c.0 -> ../../../../devices/platform/mt-i2c.0
+lrwxrwxrwx    1 root     root             0 Jun 17 16:49 mt-i2c.1 -> ../../../../devices/platform/mt-i2c.1
+lrwxrwxrwx    1 root     root             0 Jun 17 16:49 mt-i2c.2 -> ../../../../devices/platform/mt-i2c.2
+lrwxrwxrwx    1 root     root             0 Jun 17 16:49 mt-i2c.3 -> ../../../../devices/platform/mt-i2c.3
+lrwxrwxrwx    1 root     root             0 Jun 17 16:49 mt-i2c.4 -> ../../../../devices/platform/mt-i2c.4
+lrwxrwxrwx    1 root     root             0 Jun 17 16:49 mt-i2c.5 -> ../../../../devices/platform/mt-i2c.5
+lrwxrwxrwx    1 root     root             0 Jun 17 16:49 mt-i2c.6 -> ../../../../devices/platform/mt-i2c.6
+--w-------    1 root     root          4096 Jun 17 16:49 uevent
+--w-------    1 root     root          4096 Jun 17 16:49 unbind
+
+/sys/bus/platform/drivers/mt-i2cd:
+--w-------    1 root     root          4096 Jun 17 16:49 bind
+lrwxrwxrwx    1 root     root             0 Jun 17 16:49 mt-i2cd.0 -> ../../../../devices/platform/mt-i2cd.0
+--w-------    1 root     root          4096 Jun 17 16:49 uevent
+--w-------    1 root     root          4096 Jun 17 16:49 unbind
+
+/sys/bus/platform/drivers/mt-pmic:
+--w-------    1 root     root          4096 Jun 17 16:49 bind
+lrwxrwxrwx    1 root     root             0 Jun 17 16:49 mt-pmic -> ../../../../devices/platform/mt-pmic
+--w-------    1 root     root          4096 Jun 17 16:49 uevent
+--w-------    1 root     root          4096 Jun 17 16:49 unbind
+
+/sys/bus/platform/drivers/mt-pwm:
+--w-------    1 root     root          4096 Jun 17 16:49 bind
+lrwxrwxrwx    1 root     root             0 Jun 17 16:49 mt-pwm.0 -> ../../../../devices/platform/mt-pwm.0
+--w-------    1 root     root          4096 Jun 17 16:49 uevent
+--w-------    1 root     root          4096 Jun 17 16:49 unbind
+
+/sys/bus/platform/drivers/mt-rtc:
+--w-------    1 root     root          4096 Jun 17 16:49 bind
+lrwxrwxrwx    1 root     root             0 Jun 17 16:49 mt-rtc -> ../../../../devices/platform/mt-rtc
+--w-------    1 root     root          4096 Jun 17 16:49 uevent
+--w-------    1 root     root          4096 Jun 17 16:49 unbind
+
+/sys/bus/platform/drivers/mt-spi:
+--w-------    1 root     root          4096 Jun 17 16:49 bind
+lrwxrwxrwx    1 root     root             0 Jun 17 16:49 mt-spi.0 -> ../../../../devices/platform/mt-spi.0
+--w-------    1 root     root          4096 Jun 17 16:49 uevent
+--w-------    1 root     root          4096 Jun 17 16:49 unbind
+~ #
 ```
 
 ## Binary Ninja
