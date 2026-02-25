@@ -81,6 +81,8 @@ https://github.com/varunchitre15/android_kernel_mediatek_sprout
 ## MT6589 / MT6589M / MT6589T / MT8125 / MT8389
 ### 3.4.5
 
+https://github.com/dhohasaizo/Acer_E2_3.4.5-9-/
+
 ### 3.4.67
 
 https://github.com/bq/aquaris-5/blob/aquaris-5
