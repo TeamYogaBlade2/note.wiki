@@ -82,6 +82,7 @@ https://github.com/varunchitre15/android_kernel_mediatek_sprout
 ### 3.4.5
 
 https://github.com/dhohasaizo/Acer_E2_3.4.5-9-/
+https://github.com/chrmhoffmann/android_kernel_wiko_stairway
 
 ### 3.4.67
 
