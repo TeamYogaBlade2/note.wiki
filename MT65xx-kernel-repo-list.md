@@ -83,6 +83,8 @@ https://github.com/varunchitre15/android_kernel_mediatek_sprout
 
 https://github.com/dhohasaizo/Acer_E2_3.4.5-9-/
 https://github.com/chrmhoffmann/android_kernel_wiko_stairway
+https://github.com/GuneetAtwal/Blaze.Kernel-MT6589
+https://github.com/varunchitre15/MT6589_kernel_source
 
 ### 3.4.67
 
