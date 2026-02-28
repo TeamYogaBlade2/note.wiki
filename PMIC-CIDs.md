@@ -63,11 +63,14 @@ https://github.com/meizuosc/m75/blob/80ef1d26c5d73e131d064138ed09ff5a2be2bed8/me
 https://github.com/Demeterp/w732_kernel_src/blob/7fc283d1e0b00d51748c824ed7f311609211d8fe/mediatek/platform/mt6575/kernel/core/include/mach/pmic_mt6329_hw.h
 
 ```c
-#define PMIC6328_E1_CID_CODE    0x2810
-#define PMIC6328_E2_CID_CODE    0x2820
-#define PMIC6328_E3_CID_CODE    0x2830
+#define MT6328_HW_CID_E1            0x2810
+#define MT6328_HW_CID_E2            0x2820
+#define MT6328_HW_CID_E3            0x2830
+#define MT6328_SW_CID_E1            0x2810
+#define MT6328_SW_CID_E2            0x2820
+#define MT6328_SW_CID_E3            0x2830
 ```
-https://github.com/SoCXin/MT6737/blob/89eaf42ad72e6fcde9b1179c7be30e05968fe63c/linux/kernel/drivers/misc/mediatek/power/mt6735/pmic.h
+https://github.com/Parrot043/MOLY.LR9.W1444.MD.LWTG.MP.V79.P10/blob/c75ac1db93b35dcfd744e375e2afa124a56db374/driver/devdrv/pmic/src/dcl_pmic6328.c
 
 ```c
 #define PMIC6329_E1_CID_CODE    0x0029
