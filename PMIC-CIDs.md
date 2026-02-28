@@ -72,6 +72,13 @@ https://github.com/Demeterp/w732_kernel_src/blob/7fc283d1e0b00d51748c824ed7f3116
 ```
 https://github.com/Parrot043/MOLY.LR9.W1444.MD.LWTG.MP.V79.P10/blob/c75ac1db93b35dcfd744e375e2afa124a56db374/driver/devdrv/pmic/src/dcl_pmic6328.c
 
+```
+#define PMIC6328_E1_CID_CODE    0x2810
+#define PMIC6328_E2_CID_CODE    0x2820
+#define PMIC6328_E3_CID_CODE    0x2830
+```
+https://github.com/parthibx24/android_kernel_mediatek_k35/blob/4853d1fd9e40563573fa6d6b32b75d571a95e2b7/drivers/misc/mediatek/power/mt6735/pmic.h
+
 ```c
 #define PMIC6329_E1_CID_CODE    0x0029
 ```
