@@ -146,6 +146,18 @@ https://github.com/in1tialford/android_kernel_xiaomi_fleur/blob/e5422a5ca3bfd008
 https://github.com/archermind/MTK_X20_BASE_AOSP/blob/977e6ec44363be5ce1eebf9c47339fe5f4ca0947/kernel-3.18/sound/soc/codecs/mt6391.c
 
 ```c
+enum {
+	PMIC6391_E1_CID_CODE = 0x1091,
+	PMIC6391_E2_CID_CODE = 0x2091,
+	PMIC6397_E1_CID_CODE = 0x1097,
+	PMIC6397_E2_CID_CODE = 0x2097,
+	PMIC6397_E3_CID_CODE = 0x3097,
+	PMIC6397_E4_CID_CODE = 0x4097
+};
+```
+https://github.com/system76/coreboot/blob/05dda8aa05f988f3d38720b46804c9cf2590855a/src/soc/mediatek/mt8173/include/soc/mt6391.h
+
+```c
 enum chip_id {
 	MT6323_CHIP_ID = 0x23,
 	MT6328_CHIP_ID = 0x30,
