@@ -31,6 +31,10 @@ https://github.com/4Fwolf/signal75-kernel-3.10.61
 
 
 ## MT6570 / MT6580 / MT8321
+### 3.18.41
+
+https://github.com/nik124seleznev/ZC500TG
+
 ### 3.18.79
 
 https://github.com/jmpfbmx/android_kernel_archos_ac50fnev2
