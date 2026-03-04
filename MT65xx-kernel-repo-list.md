@@ -112,6 +112,9 @@ https://github.com/hexdump0815/linux-amazon-mediatek-mt8127-kernel-source/tree/f
 
 https://github.com/djkurtz/chromiumos-third_party-kernel-mediatek
 
+### 3.18.0
+
+https://github.com/mtk09422/chromiumos-third_party-kernel-mediatek
 
 ## MT6591? / MT6591M? / MT6592 / MT6592M / MT8127?
 ### 3.4.67
