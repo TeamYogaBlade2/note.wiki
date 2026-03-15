@@ -105,6 +105,10 @@ https://github.com/hexdump0815/linux-amazon-mediatek-mt8127-kernel-source/tree/f
 
 
 ## MT8135
+### 3.10.108
+
+https://github.com/amazon-oss/android_kernel_amazon_mt8135
+
 ### 3.16.0
 
 https://github.com/djkurtz/chromiumos-third_party-kernel-mediatek
