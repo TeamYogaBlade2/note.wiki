@@ -79,9 +79,6 @@ https://github.com/LineageOS/android_kernel_mediatek_sprout/tree/cm-12.1
 https://github.com/varunchitre15/android_kernel_mediatek_sprout
 
 
-## MT6588
-
-
 ## MT6589 / MT6589M / MT6589T / MT8125 / MT8389
 ### 3.4.5
 
