@@ -158,6 +158,11 @@ enum {
 https://github.com/system76/coreboot/blob/05dda8aa05f988f3d38720b46804c9cf2590855a/src/soc/mediatek/mt8173/include/soc/mt6391.h
 
 ```c
+#define PMIC6392_E1_CID_CODE 0x1092
+```
+https://github.com/deadman96385/android_kernel_lenovo_mt8167s/blob/a9e681a8e4aa612733df79acc360c730f9f791f0/drivers/misc/mediatek/power/mt8167/pmic_mt6392.c#L31
+
+```c
 enum chip_id {
 	MT6323_CHIP_ID = 0x23,
 	MT6328_CHIP_ID = 0x30,
