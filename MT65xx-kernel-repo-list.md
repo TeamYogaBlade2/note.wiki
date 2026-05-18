@@ -113,6 +113,12 @@ https://github.com/amazon-oss/android_kernel_amazon_mt8135
 
 https://github.com/djkurtz/chromiumos-third_party-kernel-mediatek
 
+https://github.com/mtk09422/chromiumos-third_party-kernel-mediatek/blob/mtk-dev-3.16
+
+### 3.18.0
+
+https://github.com/mtk09422/chromiumos-third_party-kernel-mediatek/blob/mtk-dev-3.18
+
 ## MT6591? / MT6591M? / MT6592 / MT6592M / MT8127?
 ### 3.4.67
 https://github.com/bgtwoigu/6592_6732_drv
