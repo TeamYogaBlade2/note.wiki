@@ -128,3 +128,9 @@
 ## MT8173 (not MT65xx)
 ### 3.18.0
 - https://github.com/mtk09422/chromiumos-third_party-kernel-mediatek
+
+### 3.18.19
+- https://github.com/chaosmaster/android_kernel_amazon_suez
+
+### 3.18.79
+- https://github.com/bq/aquaris-M10
