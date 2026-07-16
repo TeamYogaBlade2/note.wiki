@@ -3,9 +3,11 @@
 - https://github.com/BPI-SINOVOIP/BPI-R2-bsp
 
 ### 4.4.198
-- https://github.com/MeIsReallyBa/padavan-4.4
-- https://github.com/stkuroneko/asuswrt-modx-next/tree/master/release/src-ra-openwrt-4210/linux
+- https://github.com/MeIsReallyBa/padavan-4.4 ?
+- https://github.com/stkuroneko/asuswrt-modx-next/tree/master/release/src-ra-openwrt-4210/linux ?
 
+### 5.4.30
+- https://github.com/wusanshou/BPI_R2_kernel
 
 ## MT6515
 
@@ -118,6 +120,10 @@
 ## MT6595 / MT6595M
 ### 3.10.35
 - https://github.com/meizuosc/m75
+
+## MT7622 (not 65xx)
+### 4.4.198
+- https://github.com/blocktrron/u6-lr-gpl/tree/master/build_dir/target-aarch64_cortex-a53%2Bneon-vfpv4_musl-1.1.19/linux-mtk_mt7622/linux-4.4.198-9a0eafb9
 
 ## MT8173 (not MT65xx)
 ### 3.18.0
