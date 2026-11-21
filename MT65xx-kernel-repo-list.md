@@ -9,6 +9,10 @@
 ### 5.4.30
 - https://github.com/wusanshou/BPI_R2_kernel
 
+## MT58xx/MT8163
+
+https://github.com/opensource-hisense/SmartTV-Series9
+
 ## MT6515
 
 
