@@ -1,0 +1,95 @@
+{{Infobox soc
+| name = MT6589
+| image = File:Mediatek-MT6589.jpg
+| imagecaption = MT6589 SoC in ceramic BGA capsule
+| manufacturer = MediaTek
+| arch = armv7
+| year = 2013
+| cpu = 4x 1.2 GHz Cortex-A7
+| gpu = PowerVR SGX544MP1 @ 286 MHz
+| process = 28
+| community_page = https://github.com/TeamYogaBlade2
+| mainline = yes
+| status_cpu = Y
+| status_uart = Y
+| status_storage = P
+| status_usb = P
+| status_display = P
+| status_gpu = N
+| status_pinctrl = Y
+| status_i2c = Y
+| status_spi =
+| status_audio = P
+| status_video = N
+| status_thermal = P
+| status_wifi = -
+| status_bluetooth = -
+| status_modem = N
+| status_gps = -
+| status_camera = N
+| status_suspend = N
+}}
+
+== Variants ==
+There are two known variants for this SoC: MT8125 and MT8389, focused on tablets market. However, both the two variants appear to be pretty the same as MT6589.
+
+* MT6589M (CPU: 1.2 GHz, GPU: 156 MHz)
+* MT6589 (CPU: 1.3 GHz ?, GPU: 266 MHz)
+* MT6589T (CPU: 1.5 GHz, GPU: 357 MHz)
+* MT6589E (CPU: 1.5 GHz)<ref>https://mix.co.id/read/7207/rilis-andromax-z-smartfren-sasar-pasar-premium</ref>
+* MT8125 (CPU: 1.2 GHz, GPU: 256 MHz)
+* MT8389 (CPU: 1.2 GHz, GPU: 286 MHz)
+* MT8389T (CPU: 1.5 GHz, GPU: 357 MHz)
+
+unknown variants
+* MT6589WMK (normal?)
+* MT6589WMK/A
+* MT6589TMK/A<ref>https://www.ariat-tech.com/datasheets/0bd8769308/MT6589WMK-A.pdf</ref>
+* MT6589TK
+* MT6589WK
+* MT6589TMK (MT6589M?)
+* MT6589TTK
+* MT6589TK/A
+* MT6589WTK<ref>https://www.ecufixtool.com/products/mtk-cpu-mt6589wk-wmk-mt6589tk-mt6589ek-cpu-chip</ref> (MT6589T?)
+* MT6589EK
+* MT8389WK<ref>https://www.ebay.com/itm/296503076069</ref>
+* MT8389M?
+* MT8121? (CPU: 1.3 GHz, GPU: 156 MHz)
+* MT6589TD <ref>https://www.mediatek.com/product-security-bulletin/september-2021#CVE_2021_0422</ref>
+* MT8117?
+
+== Devices ==
+{{#cargo_query:
+tables=Devices
+|fields=CONCAT( '[[', _pageName, '|',Manufacturer,' ',Name,']]' )=Device,Codename,Chipset,Category
+|order by=Devices.Manufacturer, Devices.Name
+|format=table
+|limit=9999
+|where=Devices.chipset LIKE '%MT6589%' or Devices.chipset LIKE '%MT8125%' or Devices.chipset LIKE '%MT8389%'
+|more results text=
+}}
+
+== Details on status ==
+Everything marked as <code>Y</code> ''should be'' fully functional, hence this section describes items marked as <code>P</code>.
+
+For more details, please see the [https://github.com/TeamYogaBlade2/linux/wiki TYB2 Wiki].
+
+=== CPU ===
+SMP, cpufreq, cpuidle (DCM) and hotplug works.
+
+=== Display ===
+Dispsys works, backlight is broken.
+
+=== GPU ===
+We can do it.
+
+=== SPI ===
+Should work.
+
+== References ==
+<references />
+
+== External links ==
+* [https://gitlab.com/mt6589-mainline/linux mt6589-mainline] Near-mainline kernel tree for MT6589 devices
+* [https://github.com/TeamYogaBlade2/linux TeamYogaBlade2/linux] Yet another near-mainline kernel tree for MT6589
+* [https://github.com/torvalds/linux/blob/master/arch/arm/boot/dts/mediatek/mt6589.dtsi mt6589.dtsi] MT6589 device tree in the mainline kernel tree
